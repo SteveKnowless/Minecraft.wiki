@@ -1,5 +1,5 @@
 # Config File Changes 
-	## AMP
+## AMP
 		Opened Router Port 25565 (Default Minecraft Port)
 		Modify server.properties
 			online-mode=false		
