@@ -6,8 +6,7 @@
 		Modify Server Settings in Admin Console to 
                         ServerType = ForgeMod	
                         Memory = 3072 
-
-agriculturalexpansion.cfg
+ agriculturalexpansion.cfg
                 canUseBonemeal=true
 
 ---		
