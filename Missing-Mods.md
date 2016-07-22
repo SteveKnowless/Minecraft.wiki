@@ -8,4 +8,4 @@ Hidden Rooms
 
 Furniture
 
-Multi-Dimension Portles
+Multi-Dimension Portals
