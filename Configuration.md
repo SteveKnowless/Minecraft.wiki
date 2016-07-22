@@ -1,5 +1,5 @@
-# Config File Changes 
-## AMP
+## Config File Changes 
+        AMP
 		Opened Router Port 25565 (Default Minecraft Port)
 		Modify server.properties
 			online-mode=false		
@@ -8,7 +8,7 @@
                         Memory = 3072 
          agriculturalexpansion.cfg
                 canUseBonemeal=true
-PersistentBits.cfg
-"Chunk Loading Radius"=6
+         PersistentBits.cfg
+                "Chunk Loading Radius"=6
 
 ---		
