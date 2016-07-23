@@ -3,10 +3,13 @@
 | [Minecraft](https://minecraft.net/en/) | 1.10.2 |
 | [Forge](http://files.minecraftforge.net/) | 12.18.1.2014 |
 | [Agricultural Expansion](http://mods.curse.com/mc-mods/minecraft/245339-agricultural-expansion) | 1.2.0 |
+| [ArmorPlus](http://mods.curse.com/mc-mods/minecraft/237366-armorplus) | 4.1.7.4 | 
 | [BetterBedrockGen](http://mods.curse.com/mc-mods/minecraft/223275-betterbedrockgen) | 5.0.0 | 
 | [Bloodmoon](http://mods.curse.com/mc-mods/minecraft/226321-bloodmoon) | 1.4.1 | 
+| [Bullseye](http://mods.curse.com/mc-mods/minecraft/247395-bullseye) | 1.0.3| 
 | [Chest Transporter](http://mods.curse.com/mc-mods/minecraft/chest-transporter) | 2.5.0 | 
-| [Ender Crop](http://mods.curse.com/mc-mods/minecraft/242269-ender-crop) | 1.3.1 | 
+| [D3Core](http://mods.curse.com/mc-mods/minecraft/223569-d3core) | 2.1.55 | 
+| [End Ores](http://mods.curse.com/mc-mods/minecraft/238191-end-ores) | 1.0 | 
 | [Ender IO](http://mods.curse.com/mc-mods/minecraft/ender-io) | 3.0.1.70 | 
 | [EnderCore](http://mods.curse.com/mc-mods/minecraft/231868-endercore) | 0.4.1.40 | 
 | [EZStorage 2](http://mods.curse.com/mc-mods/minecraft/245425-ezstorage-2) | 2.1.5 | 
