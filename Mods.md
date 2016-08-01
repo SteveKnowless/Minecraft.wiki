@@ -1,7 +1,7 @@
 | Mod           | Version       |
 | ------------- |-------------:|
 | [Minecraft](https://minecraft.net/en/) | 1.10.2 |
-| [Forge](http://files.minecraftforge.net/) | 12.18.1.2014 |
+| [Forge](http://files.minecraftforge.net/) | 12.18.1.2042 |
 | [Agricultural Expansion](http://mods.curse.com/mc-mods/minecraft/245339-agricultural-expansion) | 1.2.0 |
 | [ArmorPlus](http://mods.curse.com/mc-mods/minecraft/237366-armorplus) | 4.1.7.4 | 
 | [BetterBedrockGen](http://mods.curse.com/mc-mods/minecraft/223275-betterbedrockgen) | 5.0.0 | 
