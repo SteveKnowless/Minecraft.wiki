@@ -8,7 +8,5 @@
                         Memory = 3072 
          agriculturalexpansion.cfg
                 canUseBonemeal=true
-         PersistentBits.cfg
-                "Chunk Loading Radius"=6
 
 ---		
