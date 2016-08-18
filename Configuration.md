@@ -8,5 +8,7 @@
                         Memory = 3072 
          agriculturalexpansion.cfg
                 canUseBonemeal=true
+         EnderIO.cfg
+                capacitorBankTierThreeMaxStorageRF=2000000000
 
 ---		
